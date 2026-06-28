@@ -1,0 +1,12 @@
+{
+  "name": "copilot-instructions-zero-to-hero",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Companion repo for the 'Copilot Instructions: Zero to Hero in 4 Levels' video.",
+  "workspaces": ["api", "web"],
+  "scripts": {
+    "build": "tsc -p api",
+    "test": "vitest run",
+    "lint": "echo \"(wire up your linter here)\""
+  }
+}
